@@ -1,3 +1,5 @@
+![hr-outreach-system-v2 — project banner](assets/banner.svg)
+
 # 🚀 hr-outreach-system-v2 (Collective Production Edition)
 
 ## 💎 Overview
