@@ -35,7 +35,7 @@ npm install
 npm run build
 
 # Initialize the database
-npm run db:init
+npm run db:migrate
 
 # Or use the CLI
 node dist/cli.js init
